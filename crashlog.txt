@@ -1,0 +1,8 @@
+Could not load file or assembly 'Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed' or one of its dependencies.
+
+  at Frosty.Core.Config.UpgradeConfigs () [0x0070b] in <381ed51a52bc443aa46a775b078a2be2>:0 
+  at FrostyModManager.App.Application_Startup (System.Object sender, System.Windows.StartupEventArgs e) [0x00016] in <faa04037898b47b1be542b083bb3b73a>:0 
+  at System.Windows.Application.OnStartup (System.Windows.StartupEventArgs e) [0x00027] in <054643fc37624f36bba954de580e7f5d>:0 
+  at System.Windows.Application.<.ctor>b__1_0 (System.Object unused) [0x00014] in <054643fc37624f36bba954de580e7f5d>:0 
+  at System.Windows.Threading.ExceptionWrapper.InternalRealCall (System.Delegate callback, System.Object args, System.Int32 numArgs) [0x000c6] in <e2ce87da8f3c4e8aba22e2866374e36c>:0 
+  at System.Windows.Threading.ExceptionWrapper.TryCatchWhen (System.Object source, System.Delegate callback, System.Object args, System.Int32 numArgs, System.Delegate catchHandler) [0x00004] in <e2ce87da8f3c4e8aba22e2866374e36c>:0 
